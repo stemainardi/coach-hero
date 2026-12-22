@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Coach Hero · Old Rugby Edition",
+  "short_name": "Coach Hero",
+  "description": "Gestionale di rugby old: allena gli Old Bears Biella, una settimana alla volta.",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#06140a",
+  "theme_color": "#123f16",
+  "categories": ["games", "sports"],
+  "icons": [
+    { "src": "icone/icona-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icone/icona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icone/icona-maschera-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
