@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>Terzo tempo: il toro meccanico</title>
+<style>
+@font-face {font-family: 'Barlow';font-style: normal;font-weight: 400;font-display: swap;src: url(../../font/barlow-400-latin-ext.woff2) format('woff2');unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face {font-family: 'Barlow';font-style: normal;font-weight: 400;font-display: swap;src: url(../../font/barlow-400-latin.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face {font-family: 'Barlow';font-style: normal;font-weight: 500;font-display: swap;src: url(../../font/barlow-500-latin-ext.woff2) format('woff2');unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face {font-family: 'Barlow';font-style: normal;font-weight: 500;font-display: swap;src: url(../../font/barlow-500-latin.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face {font-family: 'Barlow';font-style: normal;font-weight: 600;font-display: swap;src: url(../../font/barlow-600-latin-ext.woff2) format('woff2');unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face {font-family: 'Barlow';font-style: normal;font-weight: 600;font-display: swap;src: url(../../font/barlow-600-latin.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face {font-family: 'Barlow Condensed';font-style: normal;font-weight: 500;font-display: swap;src: url(../../font/barlow-condensed-500-latin-ext.woff2) format('woff2');unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face {font-family: 'Barlow Condensed';font-style: normal;font-weight: 500;font-display: swap;src: url(../../font/barlow-condensed-500-latin.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face {font-family: 'Barlow Condensed';font-style: normal;font-weight: 600;font-display: swap;src: url(../../font/barlow-condensed-600-latin-ext.woff2) format('woff2');unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face {font-family: 'Barlow Condensed';font-style: normal;font-weight: 600;font-display: swap;src: url(../../font/barlow-condensed-600-latin.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face {font-family: 'Barlow Condensed';font-style: normal;font-weight: 700;font-display: swap;src: url(../../font/barlow-condensed-700-latin-ext.woff2) format('woff2');unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face {font-family: 'Barlow Condensed';font-style: normal;font-weight: 700;font-display: swap;src: url(../../font/barlow-condensed-700-latin.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face {font-family: 'Black Ops One';font-style: normal;font-weight: 400;font-display: swap;src: url(../../font/black-ops-one-400-latin-ext.woff2) format('woff2');unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face {font-family: 'Black Ops One';font-style: normal;font-weight: 400;font-display: swap;src: url(../../font/black-ops-one-400-latin.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face {font-family: 'Bungee';font-style: normal;font-weight: 400;font-display: swap;src: url(../../font/bungee-400-latin-ext.woff2) format('woff2');unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face {font-family: 'Bungee';font-style: normal;font-weight: 400;font-display: swap;src: url(../../font/bungee-400-latin.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+</style>
+<style>
+:root{--gold:#f6ff00;--lime:#b7f200;--line:#2d6a36;--mut:#a9c3a0;--disp:'Bungee',Impact,sans-serif;--cond:'Barlow Condensed',sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:#06140a;color:#eef6e8;font:16px/1.45 'Barlow',sans-serif;padding:max(8px,env(safe-area-inset-top)) 8px 8px;-webkit-tap-highlight-color:transparent;min-height:100vh;display:flex;align-items:center}
+.wrap{width:100%;max-width:min(440px,calc((100vh - 30px) * .62));margin:0 auto}
+h1{font:20px var(--disp);text-align:center;margin:2px 0 8px;color:var(--gold)}
+.game{position:relative;border:3px solid var(--gold);overflow:hidden;user-select:none;-webkit-user-select:none;touch-action:manipulation;background:#2a1708}
+.hud{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:6px 8px;background:#0b2b0d;border-bottom:2px solid var(--line)}
+.sc{font:700 14px var(--cond);text-transform:uppercase;color:var(--mut);line-height:1.1}.sc b{display:block;font:22px var(--disp);color:#fff}
+.sc.me b{color:var(--gold)}.sc.r{text-align:right}
+.clock{font:34px var(--disp);color:var(--gold);min-width:70px;text-align:center;text-shadow:0 0 12px rgba(246,255,0,.6)}
+.clock.hot{color:#ff6a55;text-shadow:0 0 12px rgba(255,80,60,.7)}
+svg.scene{display:block;width:100%;height:auto}
+.mid{position:absolute;left:0;right:0;top:46px;text-align:center;pointer-events:none}
+.mid .me2{display:inline-block;margin-top:4px;font:700 15px var(--cond);text-transform:uppercase;background:var(--gold);color:#102000;padding:1px 8px}
+.pow{position:absolute;font:26px var(--disp);color:#fff;-webkit-text-stroke:2px #c8102e;pointer-events:none;animation:pow .45s ease-out forwards}
+@keyframes pow{0%{transform:scale(.4) rotate(-10deg);opacity:1}40%{transform:scale(1.25) rotate(4deg);opacity:1}100%{transform:scale(1) translateY(-26px);opacity:0}}
+.tapW{padding:10px;background:#0b2b0d;border-top:2px solid var(--line)}
+.tap{width:100%;font:30px var(--disp);padding:18px 10px;background:var(--gold);color:#102000;border:0;box-shadow:0 7px 0 #6b7000,0 0 24px rgba(246,255,0,.5);cursor:pointer;touch-action:manipulation}
+.tap:active,.tap.dn{transform:translateY(5px);box-shadow:0 2px 0 #6b7000}
+.tap[disabled]{opacity:.45}
+.over{position:absolute;inset:0;background:rgba(0,0,0,.78);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:16px;gap:10px}
+.over h2{font:28px/1.05 var(--disp);color:var(--gold);margin:0;text-shadow:0 3px 0 #0d310d}
+.over p{margin:0;font:600 16px/1.35 'Barlow',sans-serif}
+.over .kick{font:700 13px var(--cond);letter-spacing:.14em;text-transform:uppercase;color:var(--lime)}
+.tut{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.6);z-index:6;padding:14px}
+.tutC{background:linear-gradient(#11401a,#08260c);border:3px solid var(--gold);padding:14px 14px 16px;max-width:330px;text-align:center;box-shadow:0 0 30px rgba(246,255,0,.25)}
+.tutC .kick{margin:0;font:700 13px var(--cond);letter-spacing:.16em;color:var(--lime);text-transform:uppercase}
+.tutC h3{font:24px var(--disp);color:var(--gold);margin:2px 0 10px}
+.tutC ol{list-style:none;padding:0;margin:0 0 12px;display:grid;gap:7px;text-align:left}
+.tutC li{display:flex;gap:9px;align-items:center;background:#06200a;border:2px solid var(--line);padding:6px 8px;font:600 15px/1.25 'Barlow',sans-serif;color:#eef6e8}
+.tutC li i{font-style:normal;flex:none;width:30px;height:30px;display:grid;place-items:center;border-radius:50%;background:var(--lime);color:#102000;font:16px var(--disp)}
+.btn{font:700 17px var(--cond);text-transform:uppercase;padding:10px 16px;border:0;background:var(--lime);color:#102000;cursor:pointer;transform:skewX(-6deg);box-shadow:0 0 12px rgba(183,242,0,.4)}
+.btn.alt{background:transparent;border:2px solid var(--line);color:#e9ffb0;box-shadow:none}
+.rank{display:grid;gap:4px;width:min(300px,100%)}
+.rank div{display:flex;justify-content:space-between;background:#0b2b0d;border:2px solid var(--line);padding:4px 10px;font:700 18px var(--cond);text-transform:uppercase}
+.rank div.me{border-color:var(--gold);color:var(--gold)}
+.tiles{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}.tile{background:#06200a;border:2px solid var(--line);padding:3px 8px;font:700 15px var(--cond);text-transform:uppercase}.tile i{font-style:normal;color:var(--lime)}.tile i.neg{color:#ff8a70}
+.cd{font:90px var(--disp);color:var(--gold);text-shadow:0 6px 0 #0d310d;animation:cd .9s ease-out}
+@keyframes cd{0%{transform:scale(2);opacity:0}30%{transform:scale(1);opacity:1}100%{opacity:1}}
+.box{background:linear-gradient(#0f3a12,#0a260c);border:2px solid var(--line);padding:12px;margin-top:12px}
+.box h2{font:17px var(--disp);color:var(--gold);margin:0 0 6px}.box p,.box li{font-size:15px;color:#dfeed7;margin:0 0 6px}.box ul{padding-left:18px;margin:0}.box b{color:#fff}
+
+.led{display:grid;grid-template-columns:1fr auto 1fr;gap:6px;align-items:center;padding:6px 8px;background:#050805;border-bottom:3px solid #222}
+.ledP{font:700 13px var(--cond);text-transform:uppercase;color:#ff9d2e;line-height:1.05;text-shadow:0 0 6px rgba(255,140,30,.7)}
+.ledP.r{text-align:right}.ledP b{display:block;font:24px var(--disp);color:#ffb347}
+.ledP .gl{display:flex;gap:2px;margin-top:3px}.ledP.r .gl{justify-content:flex-end}
+.ledP .gl s{width:7px;height:10px;border:1px solid #ff9d2e;border-top:0;opacity:.35;text-decoration:none}.ledP .gl s.f{background:#ff9d2e;opacity:1}
+.meterW{position:absolute;left:6px;top:96px;width:34px;height:190px;display:flex;flex-direction:column;align-items:center;gap:3px;pointer-events:none}
+.meterW .lab{font:700 11px var(--cond);color:#fff;text-transform:uppercase;letter-spacing:.06em;text-shadow:0 1px 2px #000}
+.meterB{flex:1;width:22px;border:2px solid #fff;background:rgba(0,0,0,.45);position:relative;border-radius:3px;overflow:hidden}
+.meterB i{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(#fff8d0,#f3d36b);transition:height .08s}
+.meterW .pc{font:15px var(--disp);color:var(--gold);text-shadow:0 2px 0 #000}
+.hint{position:absolute;left:50%;top:40%;transform:translate(-50%,-50%);font:30px var(--disp);color:#fff;-webkit-text-stroke:2px #c8102e;pointer-events:none;opacity:0}
+.hint.on{animation:hint .7s ease-out}
+@keyframes hint{0%{opacity:0;transform:translate(-50%,-50%) scale(.6)}25%{opacity:1;transform:translate(-50%,-50%) scale(1.15)}100%{opacity:0;transform:translate(-50%,-70%) scale(1)}}
+.pads{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px;background:#0b2b0d;border-top:2px solid var(--line)}
+.pad{-webkit-touch-callout:none;user-select:none;-webkit-user-select:none;font:24px var(--disp);padding:16px 6px;border:0;cursor:pointer;touch-action:manipulation;color:#102000}
+.pad small{display:block;font:700 13px var(--cond);letter-spacing:.08em}
+.pad.up{background:var(--gold);box-shadow:0 7px 0 #6b7000,0 0 20px rgba(246,255,0,.45)}
+.pad.dn2{background:#7ad1ff;box-shadow:0 7px 0 #1d5f86,0 0 20px rgba(122,209,255,.4)}
+.pad.dn{transform:translateY(5px);box-shadow:0 2px 0 #333}
+.pad[disabled]{opacity:.45}
+.pad.l{background:var(--gold);box-shadow:0 7px 0 #6b7000,0 0 20px rgba(246,255,0,.45)}
+.pad.r{background:var(--gold);box-shadow:0 7px 0 #6b7000,0 0 20px rgba(246,255,0,.45)}
+.ledP .t{font:22px var(--disp);color:#ffb347;display:block}
+.ledP .st{font:700 12px var(--cond);color:#ff9d2e;opacity:.8}
+.bal{position:absolute;left:50%;transform:translateX(-50%);top:58px;width:220px;height:16px;border:2px solid #fff;border-radius:9px;background:linear-gradient(90deg,#c8102e 0 12%,#f2a400 12% 30%,#1c9e44 30% 70%,#f2a400 70% 88%,#c8102e 88%);pointer-events:none;box-shadow:0 2px 6px rgba(0,0,0,.5)}
+.pad.go{animation:goP .35s ease-in-out infinite alternate}@keyframes goP{to{background:#fff;box-shadow:0 7px 0 #6b7000,0 0 30px #fff}}
+.bal i{position:absolute;top:-5px;width:6px;height:22px;margin-left:-3px;background:#fff;border:1px solid #000;left:50%}
+</style></head><body><div class="wrap">
+<div class="game" id="game">
+ <div class="led"><div class="ledP" id="l1"></div><div class="clock" id="clock">0.0</div><div class="ledP r" id="l2"></div></div>
+ <svg class="scene" viewBox="0 0 400 360" aria-label="Il Man of the Match in sella al toro meccanico, visto di fronte">
+  <defs>
+   <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a3519"/><stop offset="1" stop-color="#2a1708"/></linearGradient>
+   <radialGradient id="mat" cx="50%" cy="40%" r="60%"><stop offset="0" stop-color="#d23a2a"/><stop offset="1" stop-color="#7d160f"/></radialGradient>
+   <radialGradient id="hide" cx="45%" cy="35%" r="70%"><stop offset="0" stop-color="#6b4024"/><stop offset="1" stop-color="#2a150a"/></radialGradient>
+   <linearGradient id="horn" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f3ead2"/><stop offset="1" stop-color="#b8a578"/></linearGradient>
+   <linearGradient id="jk" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2e1807"/><stop offset=".45" stop-color="#7a4a22"/><stop offset="1" stop-color="#2e1807"/></linearGradient>
+   <linearGradient id="jeans" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1d3550"/><stop offset=".5" stop-color="#3a6088"/><stop offset="1" stop-color="#1d3550"/></linearGradient>
+   <radialGradient id="face" cx="45%" cy="40%" r="65%"><stop offset="0" stop-color="#f6d0ae"/><stop offset="1" stop-color="#d9a17a"/></radialGradient>
+  </defs>
+  <rect width="400" height="360" fill="url(#wall)"/>
+  <g stroke="#3d2310" stroke-width="2" opacity=".6"><path d="M0 40h400M0 80h400M0 120h400M0 160h400M0 200h400"/></g>
+  <g fill="#f6ff00" opacity=".9"><circle cx="40" cy="18" r="7"/><circle cx="150" cy="14" r="6"/><circle cx="260" cy="16" r="7"/><circle cx="360" cy="20" r="7"/></g>
+  
+  <g id="crowd" opacity=".9"></g>
+  
+  <ellipse cx="200" cy="318" rx="210" ry="46" fill="#4a0c08"/><ellipse cx="200" cy="310" rx="200" ry="40" fill="url(#mat)"/>
+  <ellipse cx="200" cy="304" rx="150" ry="24" fill="none" stroke="#ff7a5a" stroke-width="2" opacity=".5"/>
+  
+  <ellipse cx="200" cy="300" rx="34" ry="9" fill="#222"/><rect x="186" y="246" width="28" height="56" fill="#3b3b3b"/><rect x="186" y="246" width="9" height="56" fill="#5a5a5a"/>
+  <g id="bull"></g>
+  <g id="fallen"></g>
+ </svg>
+ <div class="bal" id="bal"><i id="balI"></i></div>
+ <div class="mid" style="top:82px"><span class="me2" id="youLbl"></span></div>
+ <div class="hint" id="hint"></div>
+ <div class="pads"><button class="pad l" id="bl" disabled>◀ SINISTRA<small>sbilanciati a sinistra</small></button><button class="pad r" id="br" disabled>DESTRA ▶<small>sbilanciati a destra</small></button></div>
+ <div class="over" id="over"></div>
+</div>
+</div>
+<script>const Q=new URLSearchParams(location.search),FROM=[Q.get("me"),Q.get("a"),Q.get("b")];const NOMI=["Taglia","Cocci","Joe","Nico","Max","Miky","Wolf","Steve","Lego","Teo","Meme","Giulio","Poz","Renny","Bren","Erik","Manu","Pigna","Costa","Doc","Simo","Andre","Cenco","Berto"];const MAX_T=20,FALL=60;const $=s=>document.getElementById(s);const pick=(a,n)=>[...a].sort(()=>Math.random()-.5).slice(0,n);let P,st=null,playing=false,AC=null,last=0,hold=0,motor=null;function ac(){return AC||=new(window.AudioContext||window.webkitAudioContext)}function motorOn(){try{const A=ac(),o=A.createOscillator(),o2=A.createOscillator(),f=A.createBiquadFilter(),g=A.createGain();o.type="sawtooth";o2.type="square";o.frequency.value=48;o2.frequency.value=24;f.type="lowpass";f.frequency.value=260;g.gain.value=1e-4;o.connect(f);o2.connect(f);f.connect(g);g.connect(A.destination);o.start();o2.start();g.gain.exponentialRampToValueAtTime(.16,A.currentTime+.3);motor={o,o2,g,f}}catch{}}function motorSet(speed){if(!motor)return;const t=ac().currentTime;motor.o.frequency.setTargetAtTime(46+speed*40,t,.05);motor.o2.frequency.setTargetAtTime(23+speed*20,t,.05);motor.f.frequency.setTargetAtTime(240+speed*260,t,.05)}function motorOff(){if(!motor)return;const A=ac(),m=motor;motor=null;m.g.gain.setTargetAtTime(1e-4,A.currentTime,.12);setTimeout(()=>{try{m.o.stop();m.o2.stop()}catch{}},600)}function bell(){try{const A=ac(),t=A.currentTime;for(const[fr,v]of[[540,.3],[800,.2],[1270,.12]]){const o=A.createOscillator(),g=A.createGain();o.type="triangle";o.frequency.value=fr;g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.001,t+.7);o.connect(g);g.connect(A.destination);o.start(t);o.stop(t+.72)}}catch{}}function thud(){try{const A=ac(),t=A.currentTime,o=A.createOscillator(),g=A.createGain();o.frequency.setValueAtTime(120,t);o.frequency.exponentialRampToValueAtTime(40,t+.25);g.gain.setValueAtTime(.9,t);g.gain.exponentialRampToValueAtTime(.001,t+.35);o.connect(g);g.connect(A.destination);o.start(t);o.stop(t+.36);const n=Math.floor(A.sampleRate*.25),b=A.createBuffer(1,n,A.sampleRate),d=b.getChannelData(0);for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*Math.exp(-i/(n*.2));const s=A.createBufferSource(),f=A.createBiquadFilter(),g2=A.createGain();s.buffer=b;f.type="lowpass";f.frequency.value=600;g2.gain.value=.6;s.connect(f);f.connect(g2);g2.connect(A.destination);s.start(t)}catch{}}function rider(lean,arm,face){return`<g transform="rotate(${lean} 200 196)">
+   <path d="M176 196 Q150 206 142 236 L156 240 Q166 214 186 208 Z M224 196 Q250 206 258 236 L244 240 Q234 214 214 208 Z" fill="url(#jeans)" stroke="#0f1d2c" stroke-width="1.5"/>
+   <path d="M138 236 l22 0 l2 12 l-26 0 Z M262 236 l-22 0 l-2 12 l26 0 Z" fill="#3a220e"/>
+   <path d="M172 200 Q170 150 182 134 L218 134 Q230 150 228 200 Z" fill="url(#jk)" stroke="#1d0e04" stroke-width="2"/>
+   <path d="M192 134 L200 152 L208 134 Z" fill="#1c6e34"/><path d="M193 137 l7 13 7 -13" stroke="#f2d600" stroke-width="3" fill="none"/>
+   <path d="M216 142 Q${236+arm*4} ${118-arm*10} ${244+arm*6} ${90-arm*8}" stroke="#1d0e04" stroke-width="15" fill="none" stroke-linecap="round"/>
+   <path d="M216 142 Q${236+arm*4} ${118-arm*10} ${244+arm*6} ${90-arm*8}" stroke="#6a3d1a" stroke-width="12" fill="none" stroke-linecap="round"/>
+   <circle cx="${245+arm*6}" cy="${84-arm*8}" r="7" fill="#e8b48c" stroke="#a8704c"/>
+   <path d="M184 142 Q176 166 196 186" stroke="#1d0e04" stroke-width="15" fill="none" stroke-linecap="round"/><path d="M184 142 Q176 166 196 186" stroke="#6a3d1a" stroke-width="12" fill="none" stroke-linecap="round"/>
+   <circle cx="198" cy="188" r="7" fill="#e8b48c" stroke="#a8704c"/>
+   <rect x="193" y="118" width="14" height="18" fill="#e2ac84"/>
+   <ellipse cx="200" cy="104" rx="20" ry="23" fill="url(#face)" stroke="#a8704c" stroke-width="1.3"/>
+   <path d="M168 90 Q200 84 232 90 Q236 96 226 96 Q200 92 174 96 Q164 96 168 90Z" fill="#7a4a22" stroke="#3a220e" stroke-width="1.5"/><path d="M182 90 Q184 66 200 66 Q216 66 218 90 Z" fill="#8a5a2c" stroke="#3a220e" stroke-width="1.5"/><path d="M183 84 h34" stroke="#3a220e" stroke-width="3"/>
+   <g fill="#2a1a10"><circle cx="192" cy="103" r="2.5"/><circle cx="208" cy="103" r="2.5"/></g>
+   <path d="M185 97 q6 ${face>.5?3:-2} 12 0 M203 97 q6 ${face>.5?3:-2} 12 0" stroke="#3a2516" stroke-width="2.2" fill="none"/>
+   ${face>.5?'<ellipse cx="200" cy="116" rx="6" ry="5" fill="#5a1a1a"/>':'<path d="M192 114 q8 6 16 0" stroke="#7a2a2a" stroke-width="2.5" fill="#fff" stroke-linecap="round"/>'}
+  </g>`}function drawBull(tilt,spin,lean,arm,face,riding){const sx=1-Math.abs(spin)*.12;$("bull").innerHTML=`<g transform="translate(200 250) rotate(${tilt}) scale(${sx} 1) translate(-200 -250)">
+   <ellipse cx="200" cy="214" rx="74" ry="40" fill="url(#hide)" stroke="#1a0c05" stroke-width="2"/>
+   <path d="M150 200 q-6 -8 2 -16 M250 200 q6 -8 -2 -16" stroke="#1a0c05" stroke-width="2" fill="none" opacity=".6"/>
+   <path d="M168 196 q32 -10 64 0 l-4 18 q-28 -8 -56 0 Z" fill="#5a2a12" stroke="#1a0c05" stroke-width="1.5"/>
+   ${riding?rider(lean,arm,face):""}
+   <g transform="translate(${spin*18} 0)">
+    <path d="M158 232 Q118 214 104 186 Q132 204 162 210 Z M242 232 Q282 214 296 186 Q268 204 238 210 Z" fill="url(#horn)" stroke="#6b5a3a" stroke-width="1.5"/>
+    <path d="M160 214 Q160 196 200 196 Q240 196 240 214 L232 262 Q220 284 200 284 Q180 284 168 262 Z" fill="url(#hide)" stroke="#1a0c05" stroke-width="2"/>
+    <ellipse cx="148" cy="218" rx="14" ry="7" fill="#3a1d0c" transform="rotate(20 148 218)"/><ellipse cx="252" cy="218" rx="14" ry="7" fill="#3a1d0c" transform="rotate(-20 252 218)"/>
+    <ellipse cx="180" cy="228" rx="6" ry="5" fill="#ff2a1a"/><ellipse cx="220" cy="228" rx="6" ry="5" fill="#ff2a1a"/><circle cx="181" cy="227" r="2" fill="#fff"/><circle cx="221" cy="227" r="2" fill="#fff"/>
+    <ellipse cx="200" cy="268" rx="22" ry="14" fill="#c98a6a" stroke="#5a2a12" stroke-width="1.5"/><ellipse cx="192" cy="268" rx="4" ry="3" fill="#2a120a"/><ellipse cx="208" cy="268" rx="4" ry="3" fill="#2a120a"/>
+    <path d="M190 274 q10 14 20 0" stroke="#d9d9d9" stroke-width="3.5" fill="none"/>
+   </g></g>`}function drawCrowd(now,cheer){let h="";[[22,250],[58,238],[342,238],[378,250]].forEach(([x,y],i)=>{const j=cheer?Math.abs(Math.sin(now/160+i))*8:0;h+=`<g transform="translate(${x} ${y-j})"><path d="M-18 60 Q-18 18 0 14 Q18 18 18 60 Z" fill="${i%2?"#1c6e34":"#2a5a8a"}"/><circle cx="0" cy="2" r="12" fill="#e2ac84"/>
+      <path d="M-14 22 L-22 ${cheer?-10:30}" stroke="#e2ac84" stroke-width="6" stroke-linecap="round"/><path d="M14 22 L22 ${cheer?-10:30}" stroke="#e2ac84" stroke-width="6" stroke-linecap="round"/></g>`});$("crowd").innerHTML=h}function led(i){const q=P[i];return`${q.n}<span class="t">${q.t>=MAX_T?"20.0":q.t.toFixed(1)}s</span><span class="st">${q.t>=MAX_T?"domato!":"caduto"}</span>`}function hint(t){const h=$("hint");h.textContent=t;h.classList.remove("on");void h.offsetWidth;h.classList.add("on")}function newTarget(){const k=Math.min(1,st.t/22);const amp=8+18*k,side=Math.sign(st.target||Math.random()-.5)*-1;st.target=side*amp*(.55+Math.random()*.45)*(Math.random()<.25?-1:1);st.next=st.t+(1.3-.7*k)*(.6+Math.random()*.7);st.speed=1.3+2*k}function step(dt){if(st.t>=st.next)newTarget();const prev=st.tilt;st.tilt+=(st.target-st.tilt)*Math.min(1,dt*st.speed);const tv=(st.tilt-prev)/dt;st.spin=Math.sin(st.t*(1.6+st.t*.08));const acc=2.6*st.lean-1.1*tv-1.6*st.w+hold*110;st.w+=acc*dt;st.lean+=st.w*dt;st.t+=dt}function frame(now){const dt=Math.min(.04,(now-(last||now))/1e3);last=now;if(playing){step(dt);$("clock").textContent=st.t.toFixed(1);$("clock").classList.toggle("hot",Math.abs(st.lean)>FALL*.7);$("balI").style.left=`${50+Math.max(-1,Math.min(1,st.lean/FALL))*50}%`;motorSet(Math.min(1,st.t/22));$("bl").classList.toggle("go",st.lean>14);$("br").classList.toggle("go",st.lean<-14);if(Math.abs(st.lean)>FALL)fall();else if(st.t>=MAX_T)end(true)}if(st&&!st.down)drawBull(st.tilt,st.spin,st.lean,Math.sin(now/140)*(playing?1:.3),Math.abs(st.lean)/FALL,true);else if(st)drawBull(st.tilt*.3,0,0,0,0,false);drawCrowd(now,playing||st&&st.win);requestAnimationFrame(frame)}function fall(){playing=false;st.down=true;$("bl").classList.remove("go");$("br").classList.remove("go");motorOff();thud();navigator.vibrate?.(250);hint("CADUTO!");const side=Math.sign(st.lean+st.tilt)||1;$("fallen").innerHTML=`<g transform="translate(${200+side*120} 300) rotate(${side*80})"><g transform="translate(-200 -150)">${rider(0,-1,1)}</g></g>`;setTimeout(()=>end(false),1100)}function end(tamed){playing=false;motorOff();$("bl").classList.remove("go");$("br").classList.remove("go");$("bl").disabled=$("br").disabled=true;hold=0;P[0].t=Math.min(MAX_T,st.t);const rank=[...P].sort((a,b)=>b.t-a.t),win=rank[0]===P[0]&&P[0].t>rank[1].t;st.win=win;if(tamed)bell();const o=$("over");o.style.display="flex";o.innerHTML=`<p class="kick">Terzo tempo · fine</p><h2>${tamed?"TORO DOMATO!":win?"COWBOY DI BIELLA!":"TUTTI A TERRA..."}</h2>
+   <div class="rank">${rank.map(q=>`<div class="${q===P[0]?"me":""}"><span>${q===P[0]?"Tu · ":""}${q.n}</span><span>${q.t>=MAX_T?"20,0":q.t.toFixed(1).replace(".",",")} s</span></div>`).join("")}</div>
+   <p>${win?`${P[0].n} resta in sella più di tutti. Lo chiamano "il cowboy".`:`Vince ${rank[0].n}. ${P[0].n} ha il materasso stampato in faccia.`}</p>
+   <div class="tiles">${win?`<span class="tile">Motivazione squadra <i>+3</i></span><span class="tile">Fiducia squadra <i>+2</i></span>${tamed?`<span class="tile">${P[0].n} energia prossima partita <i>+3</i></span>`:""}`:'<span class="tile">Motivazione squadra <i>+1</i></span>'}</div>
+   <button class="btn" id="again">Continua</button>`;$("again").onclick=()=>parent.postMessage({mg:"toro",win,tamed},"*")}function reset(){const[a,b,c]=FROM[0]?FROM:pick(NOMI,3);P=[{n:a,t:0},{n:b,t:5+Math.random()*9},{n:c,t:4+Math.random()*11}];$("l1").innerHTML=led(1);$("l2").innerHTML=led(2);$("youLbl").textContent=`TU · ${a}`;st={t:0,tilt:0,target:0,next:.8,speed:1.6,spin:0,lean:(Math.random()-.5)*2,w:0,down:false};$("fallen").innerHTML="";$("balI").style.left="50%";$("clock").textContent="0.0";$("clock").classList.remove("hot")}function start(){reset();$("over").style.display="none";let n=3;const cd=document.createElement("div");cd.className="over";cd.style.background="rgba(0,0,0,.45)";$("game").appendChild(cd);const tick=()=>{if(n>0){cd.innerHTML=`<div class="cd">${n}</div>`;n--;setTimeout(tick,800)}else{cd.innerHTML='<div class="cd">VIA!</div>';bell();setTimeout(()=>cd.remove(),500);go()}};tick()}function go(){playing=true;$("bl").disabled=$("br").disabled=false;motorOn()}function tutorial(){const t=document.createElement("div");t.className="tut";t.innerHTML=`<div class="tutC"><p class="kick">Come si gioca</p><h3>IL TORO MECCANICO</h3><ol>
+   <li><i>◀▶</i><span>Il toro si piega a destra e a sinistra. <b>Tieni premuto</b> il lato opposto per spostare il peso.</span></li>
+   <li><i>=</i><span>La barra in alto è il tuo equilibrio: tieni la tacca nel <b>verde</b>. Se finisce in fondo al rosso, cadi.</span></li>
+   <li><i>!</i><span>Quando stai per cadere, il pulsante giusto <b>lampeggia</b>. Più resti su, più il toro va forte.</span></li>
+   <li><i>20</i><span>Gli altri due sono già saliti (tempi in alto). Vince chi resta in sella di più; a <b>20 secondi</b> il toro è domato.</span></li></ol>
+   <button class="btn" id="tutOk">Ho capito</button></div>`;$("game").appendChild(t);$("tutOk").onclick=()=>{t.remove();start()}}const held={l:false,r:false};const upd=()=>{hold=(held.r?1:0)-(held.l?1:0)};for(const[id,k]of[["bl","l"],["br","r"]]){const b=$(id);b.addEventListener("pointerdown",e=>{e.preventDefault();if(!playing)return;b.classList.add("dn");held[k]=true;upd();navigator.vibrate?.(8)});["pointerup","pointercancel","pointerleave"].forEach(ev=>b.addEventListener(ev,()=>{b.classList.remove("dn");held[k]=false;upd()}));b.addEventListener("contextmenu",e=>e.preventDefault())}document.addEventListener("keydown",e=>{if(e.code==="ArrowLeft"){held.l=true;upd()}if(e.code==="ArrowRight"){held.r=true;upd()}});document.addEventListener("keyup",e=>{if(e.code==="ArrowLeft"){held.l=false;upd()}if(e.code==="ArrowRight"){held.r=false;upd()}});reset();requestAnimationFrame(frame);tutorial();
+</script></body></html>

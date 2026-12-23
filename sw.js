@@ -1,6 +1,6 @@
 // Coach Hero: copia il gioco sul telefono, così parte anche senza rete.
-const CACHE = 'coach-hero-cea86e28a8';
-const FILES = ["./","./app-33beafe73f.js","./font/barlow-400-latin-ext.woff2","./font/barlow-400-latin.woff2","./font/barlow-500-latin-ext.woff2","./font/barlow-500-latin.woff2","./font/barlow-600-latin-ext.woff2","./font/barlow-600-latin.woff2","./font/barlow-condensed-500-latin-ext.woff2","./font/barlow-condensed-500-latin.woff2","./font/barlow-condensed-600-latin-ext.woff2","./font/barlow-condensed-600-latin.woff2","./font/barlow-condensed-700-latin-ext.woff2","./font/barlow-condensed-700-latin.woff2","./font/black-ops-one-400-latin-ext.woff2","./font/black-ops-one-400-latin.woff2","./font/bungee-400-latin-ext.woff2","./font/bungee-400-latin.woff2","./icone/icona-180.png","./icone/icona-192.png","./icone/icona-512.png","./icone/icona-maschera-512.png","./index.html","./manifest.webmanifest"];
+const CACHE = 'coach-hero-39a7910e8f';
+const FILES = ["./","./app-db3a780cc0.js","./font/barlow-400-latin-ext.woff2","./font/barlow-400-latin.woff2","./font/barlow-500-latin-ext.woff2","./font/barlow-500-latin.woff2","./font/barlow-600-latin-ext.woff2","./font/barlow-600-latin.woff2","./font/barlow-condensed-500-latin-ext.woff2","./font/barlow-condensed-500-latin.woff2","./font/barlow-condensed-600-latin-ext.woff2","./font/barlow-condensed-600-latin.woff2","./font/barlow-condensed-700-latin-ext.woff2","./font/barlow-condensed-700-latin.woff2","./font/black-ops-one-400-latin-ext.woff2","./font/black-ops-one-400-latin.woff2","./font/bungee-400-latin-ext.woff2","./font/bungee-400-latin.woff2","./gioco/minigiochi/grappe.html","./gioco/minigiochi/sculacciata.html","./gioco/minigiochi/toro.html","./icone/icona-180.png","./icone/icona-192.png","./icone/icona-512.png","./icone/icona-maschera-512.png","./index.html","./manifest.webmanifest"];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE)
@@ -27,6 +27,8 @@ async function page(req) {
 self.addEventListener('fetch', (e) => {
   const { request } = e;
   if (request.method !== 'GET' || new URL(request.url).origin !== location.origin) return;
-  if (request.mode === 'navigate') return e.respondWith(page(request));
-  e.respondWith(caches.match(request, { cacheName: CACHE }).then((r) => r || fetch(request)));
+  // I mini-giochi sono pagine in un riquadro, con i nomi dei giocatori dopo il "?": si cercano senza guardare quella parte.
+  const frame = new URL(request.url).pathname.includes('/minigiochi/');
+  if (request.mode === 'navigate' && !frame) return e.respondWith(page(request));
+  e.respondWith(caches.match(request, { cacheName: CACHE, ignoreSearch: frame }).then((r) => r || fetch(request)));
 });
