@@ -48,6 +48,7 @@ svg.scene{display:block;width:100%;height:auto}
 .tutC{background:linear-gradient(#11401a,#08260c);border:3px solid var(--gold);padding:14px 14px 16px;max-width:330px;text-align:center;box-shadow:0 0 30px rgba(246,255,0,.25)}
 .tutC .kick{margin:0;font:700 13px var(--cond);letter-spacing:.16em;color:var(--lime);text-transform:uppercase}
 .tutC h3{font:24px var(--disp);color:var(--gold);margin:2px 0 10px}
+.tutWho{margin:0 0 10px;font:600 15px/1.3 var(--body,sans-serif);color:#fff;background:rgba(246,255,0,.12);border-left:4px solid var(--gold);padding:6px 8px;text-align:left}.tutWho b{color:var(--gold)}
 .tutC ol{list-style:none;padding:0;margin:0 0 12px;display:grid;gap:7px;text-align:left}
 .tutC li{display:flex;gap:9px;align-items:center;background:#06200a;border:2px solid var(--line);padding:6px 8px;font:600 15px/1.25 'Barlow',sans-serif;color:#eef6e8}
 .tutC li i{font-style:normal;flex:none;width:30px;height:30px;display:grid;place-items:center;border-radius:50%;background:var(--lime);color:#102000;font:16px var(--disp)}
@@ -151,7 +152,7 @@ svg.scene{display:block;width:100%;height:auto}
    <div class="rank">${rank.map(q=>`<div class="${q===me?"me":""}"><span>${q===me?"Tu · ":""}${q.n}</span><span>${shown(q)} grappe</span></div>`).join("")}</div>
    <p>${win?`${me.n} vince e chiude con un rutto da record.`:`Vince ${rank[0].n}. ${me.n} tornerà a casa a piedi comunque.`}</p>
    <div class="tiles">${win?`<span class="tile">Fiducia squadra <i>+4</i></span><span class="tile">${me.n} energia prossima partita <i class="neg">−3</i></span>`:'<span class="tile">Fiducia squadra <i>+1</i></span>'}</div>
-   <button class="btn" id="again">Continua</button>`;$("again").onclick=()=>parent.postMessage({mg:"grappe",win,tamed:false},"*");navigator.vibrate?.(win?[60,60,120]:200)}function tutorial(){const t=document.createElement("div");t.className="tut";t.innerHTML=`<div class="tutC"><p class="kick">Come si gioca</p><h3>LA SFIDA DELLE GRAPPE</h3><ol>
+   <button class="btn" id="again">Continua</button>`;$("again").onclick=()=>parent.postMessage({mg:"grappe",win,tamed:false},"*");navigator.vibrate?.(win?[60,60,120]:200)}const escN=x=>String(x||"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");const WHO=FROM[0]?`<p class="tutWho">Tu sei <b>${escN(FROM[0])}</b>, il Man of the Match. Sfidanti: ${escN(FROM[1])} e ${escN(FROM[2])}.${Q.get("dick")?` Sulla sedia: <b>${escN(Q.get("dick"))}</b>, Dick of the Day.`:""}</p>`:"";function tutorial(){const t=document.createElement("div");t.className="tut";t.innerHTML=`<div class="tutC"><p class="kick">Come si gioca</p><h3>LA SFIDA DELLE GRAPPE</h3>${WHO}<ol>
    <li><i>▲</i><span>Tocca <b>ALZA</b>: porti il bicchierino alla bocca. Ogni tocco dopo è un <b>sorso</b>, oppure tieni premuto per bere di fila.</span></li>
    <li><i>%</i><span>La barra a sinistra mostra quanta grappa resta. Quando è vuota…</span></li>
    <li><i>▼</i><span>…tocca <b>ABBASSA</b>: posi il bicchiere vuoto e prendi il prossimo. Poi di nuovo ALZA.</span></li>

@@ -794,9 +794,26 @@ body.popOpen{overflow:hidden}
   <button data-v="league">Campionato</button>
   <button data-v="palmares">Palmarès</button>
 </nav>
-<script type="module" src="./app-32f41a3a3c.js"></script>
+<script type="module" src="./app-257c9a4170.js"></script>
 <script>
-if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
+if ('serviceWorker' in navigator) {
+  const sw = navigator.serviceWorker;
+  let nuova = false, toccato = true;
+  // Il telefono tiene il gioco aperto per giorni: quando si torna sul gioco si cerca la versione nuova e si ricarica,
+  // ma solo se non si è ancora toccato nulla e non c'è una partita o una finestra aperta (non sono salvate).
+  const ricarica = () => {
+    if (nuova && !toccato && !document.hidden && !document.querySelector('#matchRoot, .splash, #popup, .figOv, #mgameOv, [role=dialog]')) location.reload();
+  };
+  addEventListener('load', () => sw.register('./sw.js').catch(() => {}));
+  if (sw.controller) sw.addEventListener('controllerchange', () => { nuova = true; ricarica(); });
+  addEventListener('pointerdown', () => { toccato = true; }, true);
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) return;
+    toccato = false;
+    ricarica();
+    sw.getRegistration().then((r) => r?.update()).catch(() => {});
+  });
+}
 navigator.storage?.persist?.().catch(() => {});
 </script>
 </body>

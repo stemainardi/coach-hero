@@ -1,6 +1,6 @@
 // Coach Hero: copia il gioco sul telefono, così parte anche senza rete.
-const CACHE = 'coach-hero-c49599dfa5';
-const FILES = ["./","./app-32f41a3a3c.js","./font/barlow-400-latin-ext.woff2","./font/barlow-400-latin.woff2","./font/barlow-500-latin-ext.woff2","./font/barlow-500-latin.woff2","./font/barlow-600-latin-ext.woff2","./font/barlow-600-latin.woff2","./font/barlow-condensed-500-latin-ext.woff2","./font/barlow-condensed-500-latin.woff2","./font/barlow-condensed-600-latin-ext.woff2","./font/barlow-condensed-600-latin.woff2","./font/barlow-condensed-700-latin-ext.woff2","./font/barlow-condensed-700-latin.woff2","./font/black-ops-one-400-latin-ext.woff2","./font/black-ops-one-400-latin.woff2","./font/bungee-400-latin-ext.woff2","./font/bungee-400-latin.woff2","./gioco/minigiochi/grappe.html","./gioco/minigiochi/sculacciata.html","./gioco/minigiochi/toro.html","./icone/icona-180.png","./icone/icona-192.png","./icone/icona-512.png","./icone/icona-maschera-512.png","./index.html","./manifest.webmanifest"];
+const CACHE = 'coach-hero-2c2dc13b06';
+const FILES = ["./","./app-257c9a4170.js","./font/barlow-400-latin-ext.woff2","./font/barlow-400-latin.woff2","./font/barlow-500-latin-ext.woff2","./font/barlow-500-latin.woff2","./font/barlow-600-latin-ext.woff2","./font/barlow-600-latin.woff2","./font/barlow-condensed-500-latin-ext.woff2","./font/barlow-condensed-500-latin.woff2","./font/barlow-condensed-600-latin-ext.woff2","./font/barlow-condensed-600-latin.woff2","./font/barlow-condensed-700-latin-ext.woff2","./font/barlow-condensed-700-latin.woff2","./font/black-ops-one-400-latin-ext.woff2","./font/black-ops-one-400-latin.woff2","./font/bungee-400-latin-ext.woff2","./font/bungee-400-latin.woff2","./gioco/minigiochi/grappe.html","./gioco/minigiochi/sculacciata.html","./gioco/minigiochi/toro.html","./icone/icona-180.png","./icone/icona-192.png","./icone/icona-512.png","./icone/icona-maschera-512.png","./index.html","./manifest.webmanifest"];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE)
@@ -15,10 +15,10 @@ self.addEventListener('activate', (e) => {
     .then(() => self.clients.claim()));
 });
 
-// Pagina: prima la rete (così arrivano gli aggiornamenti), con la copia salvata dopo 3 secondi o senza rete.
+// Pagina: prima la rete, chiedendo sempre se è cambiata (GitHub la farebbe tenere per 10 minuti), con la copia salvata dopo 3 secondi o senza rete.
 async function page(req) {
   const saved = () => caches.match('./index.html', { cacheName: CACHE });
-  const net = fetch(req).then((r) => { if (!r.ok) throw new Error(String(r.status)); return r; });
+  const net = fetch(req.url, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(String(r.status)); return r; });
   net.catch(() => {});
   const late = new Promise((ok) => setTimeout(ok, 3000)).then(saved).then((r) => r || net);
   return Promise.race([net, late]).catch(async () => (await saved()) || Response.error());
